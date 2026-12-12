@@ -1,28 +1,28 @@
-#+TITLE: i3-projects
-#+AUTHOR: Kyle Avrett
-#+STARTUP: content
+# i3-projects
 
-Project creation and management for i3-wm.
+Project creation and management for i3-wm
 
-* Description
-This is a command line utility that interacts with i3-msg to make creation and management of projects easier in i3-wm.
+## Install
 
-For example, if you want to work on multiple things in i3 you have to keep track of which application belongs to which project in your head. It gets even worse when you have multiple applications on multiple workspaces. This project provides commands that interact with i3 to contextualize workspaces and keep projects separate so you can create and switch to them easily.
-* Quickstart
-** Arch Linux
-#+BEGIN_EXAMPLE
-yaourt -S i3-projects
-#+END_EXAMPLE
-** From Source
-Download python3 and zenity and make them available on $PATH.
+### Arch Linux
 
-#+BEGIN_EXAMPLE
+``` shell
+yay -S i3-projects
+```
+
+### From Source
+
+``` shell
 git clone https://github.com/zzelman/i3-projects
 cd i3-projects
 sudo cp i3-projects /usr/bin
-#+END_EXAMPLE
-* Example .i3/config
-#+BEGIN_EXAMPLE
+```
+
+## Usage
+
+Example `.i3/config`:
+
+``` shell
 # focus or create a new project on all outputs
 bindsym $mod+p exec i3-projects focus_project
 
@@ -49,11 +49,15 @@ bindsym $mod+Ctrl+5 exec i3-projects move_to_project 5
 
 # startup with a project called misc
 exec --no-startup-id i3-projects focus_project misc
-#+END_EXAMPLE
-* Dependencies
-    - i3 :: https://github.com/i3/i3
-    - python3 :: https://www.python.org/download/releases/3.0/
-    - zenity :: https://en.wikipedia.org/wiki/Zenity
-* Other useful projects for i3
-    - py3status :: https://github.com/ultrabug/py3status
-    - rofi :: https://github.com/DaveDavenport/rofi
+```
+
+## Dependencies
+
+- **i3**: https://github.com/i3/i3
+- **python3**: https://www.python.org/download/releases/3.0/
+- **zenity**: https://en.wikipedia.org/wiki/Zenity
+
+## Other Useful Things for i3
+
+- **py3status**: https://github.com/ultrabug/py3status
+- **rofi**: https://github.com/DaveDavenport/rofi
