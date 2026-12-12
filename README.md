@@ -13,7 +13,7 @@ yay -S i3-projects
 ### From Source
 
 ``` shell
-git clone https://github.com/zzelman/i3-projects
+git clone https://github.com/kyle-avrett/i3-projects
 cd i3-projects
 sudo cp i3-projects /usr/bin
 ```
